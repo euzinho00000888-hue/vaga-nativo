@@ -24,7 +24,7 @@ jobs:
         with:
           name: vaga
           path: vaga.mcmod
-      - run: gh release create v2.3.0 vaga.mcmod --target ${{ github.sha }} --generate-notes
+      - run: gh release create v2.4.0 vaga.mcmod --target ${{ github.sha }} --generate-notes
         env:
           GH_TOKEN: ${{ github.token }}
 permissions:

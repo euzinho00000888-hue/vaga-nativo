@@ -2,7 +2,7 @@
   "type": "preload-native",
   "name": "vaga",
   "author": "Vaga Ocupada",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "entry": "libvaga.so",
   "minecraft_versions": ["1.26.71.1"]
 }
