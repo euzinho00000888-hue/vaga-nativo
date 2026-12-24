@@ -19,12 +19,12 @@ jobs:
           mkdir pkg
           cp manifest.json pkg/
           cp "$(find build -name libvaga.so | head -n1)" pkg/
-          cd pkg && zip -r ../vaga.levipack .
+          cd pkg && zip -r ../vaga.mcmod .
       - uses: actions/upload-artifact@v4
         with:
           name: vaga
-          path: vaga.levipack
-      - run: gh release create v2.0.${{ github.run_number }} vaga.levipack --generate-notes
+          path: vaga.mcmod
+      - run: gh release create v2.1.0 vaga.mcmod --target ${{ github.sha }} --generate-notes
         env:
           GH_TOKEN: ${{ github.token }}
 permissions:
