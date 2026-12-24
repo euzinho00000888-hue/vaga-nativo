@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/euzinho00000888-hue/vaga-nativo"
-version = "2.2.0"
+version = "2.3.0"
 
 [info]
 name = "Vaga Ocupada"
